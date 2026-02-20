@@ -1,0 +1,109 @@
+
+header {
+    background-image: url("poster/blurred-poster.jpg");
+    background-position: center;
+    background-size: cover;
+
+    text-align: center;
+    padding: 100px; 
+}
+
+
+#main-title {
+    font-size: 60px;
+    color: #f7e3e3;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-style: italic;
+    color: #bfbfe0;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+#release-date {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+body {
+    margin: 0;
+    background-color: #1a1a2e;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #f7e3e3;
+}
+
+h2 {
+    font-size: 26px;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #6a5acd;
+    border-bottom: 2px solid #6a5acd;
+    padding-bottom: 3px;
+}
+
+p {
+    margin: 0 20px 12px 20px;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 80%;
+    display: block;
+    margin: 20px auto;      
+    border: 1px solid #dcdcdc;  
+    padding: 3px;                    
+}
+
+
+ul {
+    margin-left: 40px;
+}
+
+
+.cast-name {
+    margin-bottom: 15px;
+}
+
+
+table {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;        
+    border-collapse: collapse;
+}
+
+
+th, td {
+    border: 1px solid #dcdcdc;
+    padding: 8px;
+    text-align: center;
+}
+
+
+th {
+    background-color: #2e2e4d;
+}
+
+
+tr:hover {
+    background-color: #1f1f3d;
+    font-weight: bold;
+}
+
+
+footer {
+    background-color: #0f0f1f;
+    text-align: center;
+    padding: 20px;
+}
+
+
+section {
+    margin-bottom: 30px; 
+    padding: 20px;      
+}
